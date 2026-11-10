@@ -2,6 +2,11 @@
 
 All notable changes to `@quickpose/react-native` will be documented in this file.
 
+## [0.7.3] - 2026-11-10
+
+### Fixed
+- `fitness.frontPushUps` counts push-ups filmed head-on from above.
+
 ## [0.7.1] - 2026-08-26
 
 ### Changed
